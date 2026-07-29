@@ -44,10 +44,9 @@ A structured refinement approach was executed using 3 mesh densities with an eff
 
 ---
 
-## 📁 Repository Structure
-* `/geometry`: Raw CAD domain files (`.step`).
-* `/data`: Exported numerical data ($C_p$ distributions, residuals, force coefficients).
-* `/images`: High-resolution captures of mesh topology, velocity vectors, and pressure fields.
+## 📁 Repository Contents
+* `README.md`: Project overview, numerical setup parameters, and GCI uncertainty analysis.
+* `NACA0012_Aerodynamic_Flow_Analysis_Report.pdf`: Full technical analysis report detailing the methodology, grid convergence study, and fluid dynamic findings.
 
 ---
 
